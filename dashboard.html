@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h5>Client Management Dashboard</h5>
+        <button class="burger-btn" id="burgerBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button> 
+    </header>
+    <!-- Add overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    
+    <aside class="sidebar" role="complementary" id="sidebar">
+        <h5>
+            Game<span>Hub</span>
+        </h5>
+        <nav>
+            <ul>
+            <li><a href="./dashboard.html">Dashboard</a></li>
+            <li><a href="./clients.html">Clients</a></li>
+            <li><a href="./reports.html">Reports</a></li>
+            <li><a href="./orders.html">Orders</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <section>
+            <h2>Welcome to Game<span>Hub</span> Client Management Dashboard</h2>
+        </section>
+
+        <div class="form">
+        <input type="text" id="nameInput" placeholder="Full Name" />
+        <input type="email" id="emailInput" placeholder="Email" />
+        <select id="statusInput">
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select>
+        <button id="addBtn">Add Clients</button>
+        </div>
+
+        <div class="filters">
+        <input type="text" id="search" placeholder="Search clients..." />
+        <select id="statusFilter">
+            <option value="all">All Statuses</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select>
+        </div>
+
+        <div id="clients" class="container"></div>
+    </main>
+        <script src="./scripts/toggle.js"></script>
+        <script src="./scripts/dashboard.js"></script>
+</body>
+</html>

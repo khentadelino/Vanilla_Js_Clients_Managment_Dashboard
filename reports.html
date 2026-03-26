@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h5>Reports Dashboard</h5>
+        <button class="burger-btn" id="burgerBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button> 
+    </header>
+    <!-- Add overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    
+    
+    <aside class="sidebar" role="complementary" id="sidebar">
+        <h5>
+            Game<span>Hub</span>
+        </h5>
+        <nav>
+            <ul>
+            <li><a href="./dashboard.html">Dashboard</a></li>
+            <li><a href="./clients.html">Clients</a></li>
+            <li><a href="./reports.html">Reports</a></li>
+            <li><a href="./orders.html">Orders</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <section>
+            <h2>Game<span>Hub</span> Client Summary</h2>
+        </section>
+
+
+    <div class="filters">
+        <h3 id="totalClients">Total Clients: 0</h3>
+        <h3>Active Clients: <span id="activeCountHeader">0</span></h3>
+        <h3>Inactive Clients: <span id="inactiveCountHeader">0</span></h3>
+
+        <select id="statusFilter">
+            <option value="all">All Statuses</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select>
+    </div>
+
+    <div id="report-list" class="container">
+        <div class="bar-container">
+            <span>Active Clients: <span id="activeCountBar">0</span></span>
+            <div class="bar">
+                <div id="activeBar"></div>
+            </div>
+        </div>
+
+        <div class="bar-container">
+            <span>Inactive Clients: <span id="inactiveCountBar">0</span></span>
+            <div class="bar">
+                <div id="inactiveBar"></div>
+            </div>
+        </div>
+    </div>
+
+    </main>
+    <script src="./scripts/toggle.js"></script>
+    <script src="./scripts/reports.js"></script>
+</body>
+</html>
